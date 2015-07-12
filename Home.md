@@ -1,6 +1,6 @@
-Welcome to the smfnyExample wiki!
+# Welcome to the smfnyExample wiki!
 Some description needs for this projects 
-0-This project developed for a big company for managing assets and their assets, in Iran there are many governmental company that needs to have a unique code for every asset such as chair,computer,desks,cars,.... that they have and manage that.
+This project developed for a big company for managing assets and their assets.<br> In Iran there are many governmental companies that needs to have a unique code for every asset such as chair,computer,desks,cars,.... that they have and manage that.
 This web application provide this feature to<br> 
 1-Add new asset<br>
 2-Manage exist assets to move to departments<br>
